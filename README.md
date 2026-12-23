@@ -2,6 +2,8 @@
 
 LightHouse x Serverpod, challenge 02 (Superpowers in Your Pocket), Team Vagabonds.
 
+Live: https://nighteye.serverpod.space
+
 A phone on the dashboard watches the road at night. It says "Dip now" when another vehicle's lights appear, and when oncoming
 lights dazzle you it marks the place on a map that every driver shares. Next time someone drives towards a place with three or
 more reports, their phone says "Glare spot ahead".
@@ -35,6 +37,8 @@ The web app has the glare map and two recorded drives that go through the same d
 cd nighteye_flutter
 flutter run --release --dart-define=SERVER_URL=http://<computer address>:8080/
 ```
+
+Deploy: `serverpod cloud deploy` in `nighteye_server`.
 
 Tests: `dart test` in `nighteye_server`, `flutter test` in `nighteye_flutter`.
 
