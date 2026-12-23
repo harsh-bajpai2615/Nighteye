@@ -1,0 +1,30 @@
+services:
+  # Development services
+  postgres:
+    image: ghcr.io/serverpod/postgres:16
+    ports:
+      - "8090:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_DB: nighteye
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set it in your shell}
+    volumes:
+      - nighteye_data:/var/lib/postgresql/data
+
+
+  # Test services
+  postgres_test:
+    image: ghcr.io/serverpod/postgres:16
+    ports:
+      - "9090:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_DB: nighteye_test
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set it in your shell}
+    volumes:
+      - nighteye_test_data:/var/lib/postgresql/data
+
+
+volumes:
+  nighteye_data:
+  nighteye_test_data:

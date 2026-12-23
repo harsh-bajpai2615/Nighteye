@@ -1,0 +1,15 @@
+### One oncoming high beam, placed on a grid of about 110 metres.
+class: GlareReport
+table: glare_report
+fields:
+  latitude: double
+  longitude: double
+  ### How long the glare lasted.
+  seconds: double
+  ### Set by the server.
+  seenAt: DateTime
+  ### True when it came from a recorded clip rather than a drive.
+  replay: bool
+indexes:
+  glare_report_place_idx:
+    fields: latitude, longitude, seenAt

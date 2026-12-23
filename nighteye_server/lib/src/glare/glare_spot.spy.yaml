@@ -1,0 +1,9 @@
+### Every report in one grid square, added up.
+class: GlareSpot
+fields:
+  latitude: double
+  longitude: double
+  reports: int
+  seconds: double
+  lastSeen: DateTime
+  replay: bool
